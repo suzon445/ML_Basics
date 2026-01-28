@@ -1,0 +1,5 @@
+DAY 1: 28th January 2026
+ Install Anaconda and set m VS code for this course
+ command that I use
+   cd Path_Name(acces any folder)
+   code .(open vs code)
